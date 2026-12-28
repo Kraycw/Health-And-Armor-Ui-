@@ -13,7 +13,7 @@
 
 ### 1) Download / copy the folder
 1. Download this GitHub repository (**Code** button > **Download ZIP**) or clone it.
-2. Copy the `fivem_hud` folder into your FiveM server's `resources` folder.
+2. Copy the `fivem_hud` folder into your FiveM server's `resources` folded. 
 
 ### Example:
 
